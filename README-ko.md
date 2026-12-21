@@ -99,6 +99,7 @@ Seedance 2.0 동영상 생성을 지원하는 ByteDance 공식 제품.
 |:-----|:-----|:------------|
 | [即梦 (Jimeng)](https://jimeng.jianying.com) | 공식 플랫폼 | Seedance 2.0을 위한 ByteDance 공식 웹 인터페이스 |
 | [Volcano API](https://exp.volcengine.com/ark/vision) | 공식 API | ByteDance Volcano Engine API — Seedance를 프로그래밍 방식으로 테스트 및 통합 |
+| [Ace Data Cloud Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | 서드파티 MCP 서버 | Seedance 2.0 동영상 생성 작업을 제출하고 작업 ID로 결과를 조회합니다. 생성에는 사용량 기반 과금이 적용되는 Ace Data Cloud API 계정이 필요합니다. |
 | [wavespeed.ai](https://wavespeed.ai) | 서드파티 API | 고속 추론 Seedance API |
 | [replicate.com](https://replicate.com) | 서드파티 API | Seedance 모델이 포함된 클라우드 API 마켓플레이스 |
 | [fal.ai](https://fal.ai) | 서드파티 API | 동영상 생성을 포함한 서버리스 AI 추론 |

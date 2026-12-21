@@ -99,6 +99,7 @@ Generate Seedance videos programmatically or through third-party platforms.
 |:-----|:-----|:------------|
 | [即梦 (Jimeng)](https://jimeng.jianying.com) | Official Platform | Official ByteDance web interface for Seedance 2.0 |
 | [Volcano API](https://exp.volcengine.com/ark/vision) | Official API | ByteDance Volcano Engine API — test and integrate Seedance programmatically |
+| [Ace Data Cloud Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | Third-party MCP server | Submit Seedance 2.0 video jobs and look up results by task ID. Generation uses a metered Ace Data Cloud API account. |
 | [wavespeed.ai](https://wavespeed.ai) | Third-party API | Fast inference Seedance API |
 | [replicate.com](https://replicate.com) | Third-party API | Cloud API marketplace with Seedance models |
 | [fal.ai](https://fal.ai) | Third-party API | Serverless AI inference including video generation |

@@ -99,6 +99,7 @@ GitHub 上精选的 Seedance 2.0 提示词仓库。
 |:----|:----|:----|
 | [即梦 (Jimeng)](https://jimeng.jianying.com) | 官方平台 | 字节跳动官方 Seedance 2.0 Web 界面 |
 | [火山引擎 API](https://exp.volcengine.com/ark/vision) | 官方 API | 字节火山引擎 API —— 测试和接入 Seedance |
+| [Ace Data Cloud Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | 第三方 MCP 服务 | 提交 Seedance 2.0 视频任务并按任务 ID 查询结果。生成使用按用量计费的 Ace Data Cloud API 账户。 |
 | [wavespeed.ai](https://wavespeed.ai) | 第三方 API | 快速推理 Seedance API |
 | [replicate.com](https://replicate.com) | 第三方 API | 云端 API 市场，含 Seedance 模型 |
 | [fal.ai](https://fal.ai) | 第三方 API | Serverless AI 推理，含视频生成模型 |
