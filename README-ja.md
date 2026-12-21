@@ -99,6 +99,7 @@ Seedance 2.0 動画生成をサポートする ByteDance の公式製品。
 |:-----|:-----|:------------|
 | [即梦 (Jimeng)](https://jimeng.jianying.com) | 公式プラットフォーム | Seedance 2.0 の ByteDance 公式 Web インターフェース |
 | [Volcano API](https://exp.volcengine.com/ark/vision) | 公式 API | ByteDance Volcano Engine API — Seedance をプログラムでテスト・統合 |
+| [Ace Data Cloud Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | サードパーティ MCP サーバー | Seedance 2.0 の動画生成を実行し、タスク ID で結果を取得。生成には従量課金の Ace Data Cloud API アカウントが必要。 |
 | [wavespeed.ai](https://wavespeed.ai) | サードパーティ API | 高速推論 Seedance API |
 | [replicate.com](https://replicate.com) | サードパーティ API | Seedance モデルを含むクラウド API マーケットプレイス |
 | [fal.ai](https://fal.ai) | サードパーティ API | 動画生成を含むサーバーレス AI 推論 |
